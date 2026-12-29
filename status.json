@@ -1,7 +1,0 @@
-{
-  "enabled": false,
-  "message": "এই ভার্ষন আপডেট করা হয়েছে, টেলিগ্রাম থেকে নতুন ভার্ষন ডাউনলোড করুন এবং এই ভার্ষন ডিলেট করুন ।",
-  "allowed": ["IMR-QLWW-QHWU", "IMR-5G8Y-87RY","IMR-T787-E2HD","IMR-XW58-XEAK","IMR-GWXY-XR8D","IMR-FPS9-5L28","IMR-B9RF-TWN9","IMR-CW6F-22JP","IMR-SVAE-LSLQ"],
-  "blocked": [],
-  "blocked_message": "✰ আপনার মেথড চালু নেই যোগাযোগ করুন: নিচের ⇩ Telegram বাটন চাপুন."
-}
