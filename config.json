@@ -1,0 +1,9 @@
+{
+  "project": "IMRAN Extraction Control",
+  "schema_version": 1,
+  "default_mode": "allowlist",
+  "versions_directory": "versions",
+  "active_version_source": "status.json",
+  "id_target_policy": "active_version_only",
+  "allow_multiple_versions_enabled": true
+}
