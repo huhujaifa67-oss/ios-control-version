@@ -15,7 +15,6 @@ Each version has its own status.json.
 Example:
 - versions/v1/status.json
 - versions/v2/status.json
-- versions/v3/status.json
 
 ## Version ID Management
 
