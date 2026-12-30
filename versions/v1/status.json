@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "allowed": [],
+  "allowed": ["IOS1-JUTS-7384"],
   "blocked": [],
 
   "blocked_message": "Send your method ID to the Telegram bot",
@@ -19,7 +19,7 @@
   "message_color": "default",
 
   "user_messages": {
-  "": {
+  "IOS1-JUTS-7384": {
     "bn": "সতর্কতা: আইডি অন্যকে দেবেন না",
     "en": "Warning: do not share your ID",
     "color": "yellow"
