@@ -1,0 +1,28 @@
+{
+  "enabled": true,
+  "allowed": [],
+  "blocked": [],
+
+  "blocked_message": "Send your method ID to the Telegram bot",
+  "blocked_message_bn": "আপনার মেথডের আইডি টি টেলিগ্রাম বটে পাঠান",
+  "blocked_color": "default",
+
+  "banned_message": "",
+  "banned_message_bn": "",
+
+  "off_message": "",
+  "off_message_bn": "",
+  "off_color": "default",
+
+  "message": "",
+  "message_bn": "",
+  "message_color": "default",
+
+  "user_messages": {
+  "": {
+    "bn": "সতর্কতা: আইডি অন্যকে দেবেন না",
+    "en": "Warning: do not share your ID",
+    "color": "yellow"
+    }
+  }
+}
