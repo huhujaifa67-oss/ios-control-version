@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "allowed": ["IOS1-JQXM-9RKK","IOS1-QEAB-BTPR","IMR1-JHUR-3XQR"],
+  "allowed": ["IOS1-JQXM-9RKK","IOS1-QEAB-BTPR"],
   "blocked": [],
 
   "blocked_message": "Send your method ID to the Telegram bot",
