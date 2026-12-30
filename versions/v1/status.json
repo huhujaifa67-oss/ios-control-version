@@ -1,11 +1,11 @@
 {
   "enabled": true,
-  "allowed": ["IOS1-JUTS-7384","IOS1-JQXM-9RKK","IOS1-QEAB-BTPR"],
+  "allowed": ["IOS1-JQXM-9RKK","IOS1-QEAB-BTPR","IMR1-JHUR-3XQR"],
   "blocked": [],
 
   "blocked_message": "Send your method ID to the Telegram bot",
   "blocked_message_bn": "আপনার মেথডের আইডি টি টেলিগ্রাম বটে পাঠান",
-  "blocked_color": "default",
+  "blocked_color": "red",
 
   "banned_message": "",
   "banned_message_bn": "",
