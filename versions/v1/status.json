@@ -1,10 +1,10 @@
 {
   "enabled": true,
-  "allowed": ["IOS1-8YNF-XLWV","IOS1-JQXM-9RKK","IOS1-QEAB-BTPR"],
+  "allowed": ["IOS1-8YNF-XLWV","IOS1-JQXM-9RKK"],
   "blocked": [],
 
-  "blocked_message": "Send your method ID to the Telegram bot",
-  "blocked_message_bn": "আপনার মেথডের আইডি টি টেলিগ্রাম বটে পাঠান",
+  "blocked_message": "To activate your method, send the ID in the method to the Telegram bot",
+  "blocked_message_bn": "✰ আপনার মেথড চালু করতে, মেথডে থাকা আইডি টি টেলিগ্রাম বটে পাঠান।",
   "blocked_color": "red",
 
   "banned_message": "",
