@@ -1,28 +1,27 @@
 {
   "enabled": true,
-  "allowed": ["IOS1-8YNF-XLWV","IOS1-JQXM-9RKK"],
+  "allowed": [
+    "IOS1-8YNF-XLWV",
+    "IOS1-JQXM-9RKK",
+    "IOS1-TSSG-PHM8"
+  ],
   "blocked": [],
-
   "blocked_message": "To activate your method, send the ID in the method to the Telegram bot",
   "blocked_message_bn": "✰ আপনার মেথড চালু করতে, মেথডে থাকা আইডি টি টেলিগ্রাম বটে পাঠান।",
   "blocked_color": "red",
-
   "banned_message": "",
   "banned_message_bn": "",
-
   "off_message": "",
   "off_message_bn": "",
   "off_color": "default",
-
   "message": "",
   "message_bn": "",
   "message_color": "default",
-
   "user_messages": {
-  "IOS1-JUTS-7384": {
-    "bn": "সতর্কতা: আইডি অন্যকে দেবেন না",
-    "en": "Warning: do not share your ID",
-    "color": "yellow"
+    "IOS1-JUTS-7384": {
+      "bn": "সতর্কতা: আইডি অন্যকে দেবেন না",
+      "en": "Warning: do not share your ID",
+      "color": "yellow"
     }
   }
 }
