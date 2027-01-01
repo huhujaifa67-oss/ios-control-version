@@ -2,8 +2,7 @@
   "enabled": true,
   "allowed": [
     "IOS1-8YNF-XLWV",
-    "IOS1-JQXM-9RKK",
-    "IOS1-GBPJ-ZG89"
+    "IOS1-JQXM-9RKK"
   ],
   "blocked": [],
   "blocked_message": "To activate your method, send the ID in the method to the Telegram bot",
